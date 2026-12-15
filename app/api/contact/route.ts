@@ -33,8 +33,7 @@ export async function POST(request: NextRequest) {
     // - AWS SES
     // - Resend
 
-    // Since this is a Next.js app in v0, we'll simulate the email sending
-    // and provide instructions for the user to implement their preferred service
+    // Email delivery is simulated until an email service is configured.
 
     console.log("Email would be sent to: gestion@argatec.cr")
     console.log("Email content:", emailContent)

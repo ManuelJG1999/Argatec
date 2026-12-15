@@ -20,7 +20,6 @@ export const metadata: Metadata = {
   title: "Argatec - Soluciones en Tecnología Informática",
   description:
     "Empresa líder en seguridad electrónica integral, soluciones tecnológicas y distribución de las mejores marcas del mercado.",
-  generator: "v0.app",
   icons: {
     icon: "/images/argatec-shield-logo.png",
     shortcut: "/images/argatec-shield-logo.png",

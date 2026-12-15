@@ -73,9 +73,7 @@ export function MouseFollowingLogo() {
             }}
             priority
             unoptimized
-            onLoad={() => console.log("[v0] Shield logo loaded successfully")}
             onError={(e) => {
-              console.log("[v0] Shield logo failed to load - using fallback")
               const img = e.target as HTMLImageElement
               img.src = "/images/argatec-logo.png"
             }}

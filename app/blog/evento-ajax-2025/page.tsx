@@ -54,9 +54,8 @@ export default function EventoAjaxPost() {
 
     const handleLoadedData = () => {
       video.muted = true
-      video.play().catch((err) => {
-        console.log("[v0] Autoplay prevented, user interaction needed:", err)
-      })
+      // Browsers may block autoplay until the user interacts; the video controls remain available.
+      video.play().catch(() => {})
     }
 
     video.addEventListener("loadeddata", handleLoadedData)
